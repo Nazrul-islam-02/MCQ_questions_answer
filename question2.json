@@ -1,0 +1,414 @@
+[
+  {
+    "index": 1,
+    "question": "Which of the following is the correct direct speech for: She asked me if I had finished my homework.",
+    "a": "She said, 'Have you finished your homework?'",
+    "b": "She said, 'Did you finish your homework?'",
+    "c": "She said, 'You have finished your homework?'",
+    "d": "She said, 'Had you finished your homework?'",
+    "correctAnswer": "She said, 'Have you finished your homework?'"
+  },
+  {
+    "index": 2,
+    "question": "You said to me ,'Why were you absent ?'(make it indirect speech )",
+    "a": "You asked me why I had been absent.",
+    "b": "You told me why I had been absent.",
+    "c": "You asked me why had I been absent.",
+    "d": "You told me why had been absent.",
+    "correctAnswer": "You asked me why I had been absent."
+  },
+  {
+    "index": 3,
+    "question": "What is passive form of the sentence “We teach him a good lesson”?",
+    "a": "He is teaching a good lesson by us",
+    "b": "He is being taught a good lesson by us",
+    "c": "He has been taught a good lesson by us",
+    "d": "He is taught a good lesson by us",
+    "correctAnswer": "He is taught a good lesson by us"
+  },
+  {
+    "index": 4,
+    "question": "You are requested not to make noise. (active)",
+    "a": "Please do not make noise.",
+    "b": "Do not make noise.",
+    "c": "Do not making noise.",
+    "d": "None of these",
+    "correctAnswer": "Please do not make noise."
+  },
+  {
+    "index": 5,
+    "question": "Kites were being flown by them",
+    "a": "Kites were flown by them",
+    "b": "Kites were being flown by them",
+    "c": "Kites were being flowing by them",
+    "d": "Kites was being flown by them",
+    "correctAnswer": "Kites were being flown by them"
+  },
+  {
+    "index": 6,
+    "question": "A reward has been announced for the employees who ---- hard.",
+    "a": "have worked",
+    "b": "has worked",
+    "c": "will be work",
+    "d": "have had worked",
+    "correctAnswer": "have worked"
+  },
+  {
+    "index": 7,
+    "question": "What is the masculine gender of 'mare'?",
+    "a": "Mermaid",
+    "b": "Bear",
+    "c": "Stallion",
+    "d": "Dog",
+    "correctAnswer": "Stallion"
+  },
+  {
+    "index": 8,
+    "question": "My uncle has three sons,-----work in the same office. Which of the following is the best form of pronoun in the above sentence?",
+    "a": "All of them",
+    "b": "Who all",
+    "c": "they all",
+    "d": "All of whom",
+    "correctAnswer": "All of whom"
+  },
+  {
+    "index": 9,
+    "question": "In a parliamentary system, it is not the president but the prime Minister--",
+    "a": "whom the real power",
+    "b": "who has the real power",
+    "c": "whom has the real power",
+    "d": "who the real power",
+    "correctAnswer": "who has the real power"
+  },
+  {
+    "index": 10,
+    "question": "He divided the money---the two brothers.",
+    "a": "between",
+    "b": "among",
+    "c": "in between",
+    "d": "over",
+    "correctAnswer": "in between"
+  },
+  {
+    "index": 11,
+    "question": "Tawfiq went to library with a view to _______.",
+    "a": "read a book",
+    "b": "reads a book",
+    "c": "reading a book",
+    "d": "buy some books",
+    "correctAnswer": "reading a book"
+  },
+  {
+    "index": 12,
+    "question": "Which one is the right in use?",
+    "a": "It is no good of to talk to him",
+    "b": "To talk him is of no good",
+    "c": "It's no use talking to him",
+    "d": "It's of no use how talking to him",
+    "correctAnswer": "It's no use talking to him"
+  },
+  {
+    "index": 13,
+    "question": "You should ___ your bad habit of smoking.",
+    "a": "give in",
+    "b": "give up",
+    "c": "give away",
+    "d": "give ou",
+    "correctAnswer": "give up"
+  },
+  {
+    "index": 14,
+    "question": "What is the adjective of the word 'Heart'?",
+    "a": "Heart",
+    "b": "Hearten",
+    "c": "Heartening",
+    "d": "Heartful",
+    "correctAnswer": "Heartening"
+  },
+  {
+    "index": 15,
+    "question": "He sleeps a sound sleep. এখানে sound শব্দটি-",
+    "a": "Noun",
+    "b": "Pronoun",
+    "c": "Adjective",
+    "d": "Adverb",
+    "correctAnswer": "Adjective"
+  },
+  {
+    "index": 16,
+    "question": "Behave (as a gentleman behaves). The bracket part is -",
+    "a": "an adverb clause",
+    "b": "an adjective clause",
+    "c": "a noun clause",
+    "d": "a principal clause",
+    "correctAnswer": "an adjective clause"
+  },
+  {
+    "index": 17,
+    "question": "He stood first, Here 'first' is ___",
+    "a": "adverb of time",
+    "b": "adverb of place",
+    "c": "adverb of cause",
+    "d": "adverb of order",
+    "correctAnswer": "adverb of order"
+  },
+  {
+    "index": 18,
+    "question": "Which is not true about the function of an adverb?",
+    "a": "qualifying a verb",
+    "b": "qualifying an adverb",
+    "c": "qualifying a sentence",
+    "d": "None of these",
+    "correctAnswer": "None of these"
+  },
+  {
+    "index": 19,
+    "question": "An adverb does not modify ______ .",
+    "a": "nouns",
+    "b": "adjectives",
+    "c": "verbs",
+    "d": "adverbs",
+    "correctAnswer": "nouns"
+  },
+  {
+    "index": 20,
+    "question": "What is a conjunction?",
+    "a": "A word that describes an action",
+    "b": "A word that connects words, phrases, or clauses",
+    "c": "A word that replaces a noun",
+    "d": "A word that modifies a verb",
+    "correctAnswer": "A word that connects words, phrases, or clauses"
+  },
+
+
+
+
+
+  
+  {
+    "index": 21,
+    "question": "Identify the conjunction in the following sentence: 'Although it was late, she decided to go out.'",
+    "a": "Although",
+    "b": "Was",
+    "c": "She",
+    "d": "To",
+    "correctAnswer": "Although"
+  },
+  {
+    "index": 22,
+    "question": "What is the function of the conjunction 'while'?",
+    "a": "To show time",
+    "b": "To add information",
+    "c": "To show contrast",
+    "d": "To indicate a condition",
+    "correctAnswer": "To show contrast"
+  },
+  {
+    "index": 23,
+    "question": "We watch football matches---",
+    "a": "on TV",
+    "b": "in TV",
+    "c": "in the TV",
+    "d": "at TV",
+    "correctAnswer": "on TV"
+  },
+  {
+    "index": 24,
+    "question": "Father put --- some amount of money for the education of his daughter.",
+    "a": "up",
+    "b": "aside",
+    "c": "into",
+    "d": "on",
+    "correctAnswer": "aside"
+  },
+  {
+    "index": 25,
+    "question": "He has recently parted ____ his wife.",
+    "a": "with",
+    "b": "to",
+    "c": "from",
+    "d": "at",
+    "correctAnswer": "from"
+  },
+  {
+    "index": 26,
+    "question": "Choose the correct word order:",
+    "a": "Steve almost is never late.",
+    "b": "Steve almost never late is.",
+    "c": "Steve is almost never late.",
+    "d": "Never late is almost Steve.",
+    "correctAnswer": "Steve is almost never late."
+  },
+  {
+    "index": 27,
+    "question": "\"My boyfriend ____ attacked by a group of hooligans.\"",
+    "a": "had",
+    "b": "was",
+    "c": "became",
+    "d": "got",
+    "correctAnswer": "was"
+  },
+  {
+    "index": 28,
+    "question": "The man along with his neighbours ____ working for the welfare of the people?",
+    "a": "have",
+    "b": "is",
+    "c": "were",
+    "d": "are",
+    "correctAnswer": "is"
+  },
+  {
+    "index": 29,
+    "question": "Five miles ______ a long distance.",
+    "a": "are",
+    "b": "were",
+    "c": "is",
+    "d": "have",
+    "correctAnswer": "is"
+  },
+  {
+    "index": 30,
+    "question": "Three-fourth of the work ____ finished.",
+    "a": "have been",
+    "b": "is",
+    "c": "are",
+    "d": "has been",
+    "correctAnswer": "has been"
+  },
+  {
+    "index": 31,
+    "question": "_______ have you been living in this city?",
+    "a": "How often",
+    "b": "When",
+    "c": "How many times",
+    "d": "How long",
+    "correctAnswer": "How long"
+  },
+  {
+    "index": 32,
+    "question": "ছেলেটি কাঁদতে কাঁদতে আমার কাছে এল।",
+    "a": "The boy came to me crying",
+    "b": "The boy came near me crying",
+    "c": "The boy came to me in crying",
+    "d": "The boy came to me by crying",
+    "correctAnswer": "The boy came to me crying"
+  },
+  {
+    "index": 33,
+    "question": "If the price is low, demand---",
+    "a": "is increased",
+    "b": "will be increased",
+    "c": "would be increased",
+    "d": "will increase",
+    "correctAnswer": "will increase"
+  },
+  {
+    "index": 34,
+    "question": "If I had another pen, I ______ you.",
+    "a": "would have helped",
+    "b": "could help",
+    "c": "helped",
+    "d": "had helped",
+    "correctAnswer": "could help"
+  },
+  {
+    "index": 35,
+    "question": "If you had performed well, you... the job.",
+    "a": "will get",
+    "b": "would have got",
+    "c": "would get",
+    "d": "must get",
+    "correctAnswer": "would have got"
+  },
+  {
+    "index": 36,
+    "question": "'May Allah help you' What kind of sentence is this?",
+    "a": "Optative",
+    "b": "Imperative",
+    "c": "Assertive",
+    "d": "Exclamatory",
+    "correctAnswer": "Optative"
+  },
+  {
+    "index": 37,
+    "question": "The boy from the village said, 'I- starve than beg.'- Which of the following best completes the above sentence?",
+    "a": "better",
+    "b": "rather",
+    "c": "would rather",
+    "d": "would better",
+    "correctAnswer": "would rather"
+  },
+  {
+    "index": 38,
+    "question": "People always remember patriots. Which of the following is the best passive form of the above sentence?",
+    "a": "The patriots will always be remembered by people",
+    "b": "The patriots are always being remembered",
+    "c": "People are always remembered by The patriots",
+    "d": "Patriots are always remembered by people",
+    "correctAnswer": "Patriots are always remembered by people"
+  },
+  {
+    "index": 39,
+    "question": "The best passive form of the sentence: 'We don't like idle people' ---",
+    "a": "We are not liked by idle people.",
+    "b": "Idle people are not like us.",
+    "c": "Idle people are not liked by us.",
+    "d": "Idle people are not of our liking.",
+    "correctAnswer": "Idle people are not liked by us."
+  },
+  {
+    "index": 40,
+    "question": "Complete the sentence----- Trees have ----- off their leaves.",
+    "a": "thrown",
+    "b": "fallen",
+    "c": "cast",
+    "d": "put",
+    "correctAnswer": "cast"
+  },
+  {
+    "index": 41,
+    "question": "You might enjoy a massage",
+    "a": "gerund phrase",
+    "b": "noun phrase",
+    "c": "verb phrase",
+    "d": "appositive phrase",
+    "correctAnswer": "verb phrase"
+  },
+  {
+    "index": 42,
+    "question": "You have been sleeping for a long time.",
+    "a": "adjective phrase",
+    "b": "adverb phrase",
+    "c": "verbal phrase",
+    "d": "noun phrase",
+    "correctAnswer": "verbal phrase"
+  },
+  {
+    "index": 43,
+    "question": "Which type of phrase is this? Bambi frolicked in the meadow with Thumper.",
+    "a": "prepositional phrase",
+    "b": "adjective phrase",
+    "c": "adverbial phrase",
+    "d": "none",
+    "correctAnswer": "prepositional phrase"
+  },
+  {
+    "index": 44,
+    "question": "My wife, the love of my life, is also my best friend.",
+    "a": "appositive phrase",
+    "b": "adjective phrase",
+    "c": "noun phrase",
+    "d": "none",
+    "correctAnswer": "appositive phrase"
+  },
+  {
+    "index": 45,
+    "question": "Where our knowledge ends, his begins. The underlined unit of the sentence is –",
+    "a": "noun clause",
+    "b": "adverbial clause",
+    "c": "principal clause",
+    "d": "adjective clause",
+    "correctAnswer": "principal clause"
+  }
+]
+

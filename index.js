@@ -5,7 +5,7 @@ let count = 0;
 let correctAnswer,selectBtn
 
 async function  loadQuestions() {
-    const res = await fetch("./questions.json");
+    const res = await fetch("./question2.json");
     const data = await res.json();
     questions = data;
     showQuestion(data[count]);
